@@ -39,6 +39,10 @@
 
     ;; needed for C-w and M-w to work for yanking into other programs
     (setq select-active-regions nil)
+    ;; same as default
+    (setq select-enable-primary nil)
+    ;; disables interprogram clipboard entirely
+    ;; (setq select-enable-clipboard nil)
 
     (global-set-key (kbd "C-c 9") #'rb/wl-copy)
     )
